@@ -1,0 +1,50 @@
+name: omni_passageiro
+description: "Aplicativo OMNI Mobilidade Urbana — Passageiro. Plataforma inteligente de mobilidade, transporte particular, fidelização e automações comerciais."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # GPS e Geolocalização (100% Nativo e Gratuito)
+  geolocator: ^10.1.0
+  geocoding: ^3.0.0
+
+  # Firebase Core, Realtime Database, Auth e Cloud Messaging (FCM)
+  firebase_core: ^3.8.0
+  firebase_database: ^11.1.6
+  firebase_auth: ^5.3.3
+  firebase_messaging: ^15.1.5
+  google_sign_in: ^6.2.1
+
+  # Chamada de voz em tempo real via WebRTC
+  flutter_webrtc: ^0.12.0
+
+  # Conexão HTTP Backend Centralizado
+  http: ^1.2.0
+
+  # Gerenciamento de Estado e Armazenamento
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+
+  # Pagamentos e Códigos QR Pix
+  qr_flutter: ^4.1.0
+
+  # Internacionalização, Hash e Utilitários
+  intl: ^0.19.0
+  flutter_svg: ^2.0.9
+  url_launcher: ^6.2.4
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
